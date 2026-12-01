@@ -3,7 +3,7 @@ Experiment_name: Skeleton_anonymization_unet_test
 # feeder
 feeder: feeders.feeder_anonymization.Feeder
 test_feeder_args:
-  debug: True
+  debug: False
   data_path: ./data/ntu/xview/val_data_joint.npy
   privacy_label_path: ./data/ntu/xview/val_label_privacy.pkl
   action_label_path: ./data/ntu/xview/val_label.pkl
