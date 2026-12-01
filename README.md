@@ -53,9 +53,9 @@ We provide two pre-trained model with NTU60. You can download pretrained models 
 
 To test the pre-trained models given above, run this command:
 
-```train
-python main.py --config ./config/train_adver_resnet.yaml
-python main.py --config ./config/train_adver_unet.yaml
+```test
+python main.py --config ./config/test_adver_resnet.yaml
+python main.py --config ./config/test_adver_unet.yaml
 ```
 
 Also, we provide more privacy pre-trained models for test privacy model. You can find at `/save_models/ntu_pretrained_x`.
